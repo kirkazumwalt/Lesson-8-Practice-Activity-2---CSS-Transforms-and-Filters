@@ -5,6 +5,11 @@
 
 header {
   grid-area: header;
+  border-radius: 5px;
+  padding: 10px;
+  background-color: black;
+  color: whitesmoke;
+  text-align: center;
 }
 
 footer {
