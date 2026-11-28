@@ -2,16 +2,17 @@
   font-family: sans-serif;
   
 }
-header,
+
+header {
+  grid-area: header;
+}
+
 footer {
   border-radius: 5px;
-
+  grid-area: footer;
   background-color: black;
   color: whitesmoke;
   text-align: center;
-}
-header {
-  grid-area: header;
 }
 
 li {
@@ -29,9 +30,6 @@ sidebar {
 
 }
 
-footer {
-  grid-area: footer;
-}
 .container {
   display: grid;
   grid-template-areas:
